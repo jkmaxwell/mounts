@@ -6,6 +6,8 @@ A two-part desk case for the Pimoroni Inky Frame 7.3 (Spectra). It copies the le
 
 **Status:** Printed in PLA on a Bambu Lab H2D, and the Inky Frame 7.3 fits. The clearances for the USB opening, buttons, battery plug and screws were designed from estimates.
 
+**Before you print:** check that you have four M2.5 x 12 mm screws. The case is sized for them. If you only have another size, change the holes first (see [Other screw sizes](#other-screw-sizes)).
+
 ### size
 
 About 182 mm wide, 137 mm tall and 68 mm deep. That is about 7 mm wider and 20 mm taller than the TRMNL prism, because the Inky Frame board is larger (176.2 x 139.2 mm).
@@ -31,6 +33,16 @@ About 182 mm wide, 137 mm tall and 68 mm deep. That is about 7 mm wider and 20 m
 
 - 4x M2.5 x 12 mm pan, button or socket head screws, heads under 6 mm wide. They cut their own thread in the bezel. Don't use longer screws: only about 1 mm of plastic is left before the front face.
 - 4x 10 mm stick-on rubber feet. In simulation the case slid without them when a button was pressed.
+
+#### Other screw sizes
+
+| Screw | Bezel holes | Body holes | Notes |
+|---|---|---|---|
+| M2.5 x 12 mm (as designed) | 2.1 mm | 3.0 mm | No changes needed. |
+| M2 x 12 mm | 1.6 mm | 3.0 mm | Change and reprint the bezel only. Use heads at least 3.5 mm wide, or small washers. |
+| M3 x 12 mm | 2.5 mm | 3.4 mm | Only if an M3 screw slides freely through the Inky Frame's corner holes. They appear to be sized for M2.5; never drill or force the board. The holes can be drilled out by hand. Heads must be under 6 mm wide. |
+
+The M2 and M3 sizes are calculated and have not been tested. Keep every screw at 12 mm and every bezel hole at 2.8 mm deep, because only about 1 mm of plastic is left before the front face.
 
 ### assembly
 
