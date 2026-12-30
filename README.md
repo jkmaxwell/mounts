@@ -231,3 +231,11 @@ designed by [@sethangell](https://makerworld.com/en/models/1513288-magnetic-trmn
 <img width="838" height="1069" alt="trmnl-bmp280-mount" src="https://github.com/user-attachments/assets/3a648791-3621-41ba-9d1b-c2a0eb58bcc6" />
 
 designed by [@lanrat](https://github.com/lanrat/trmnl_plugins/blob/main/3D_models/Trmnl%20BMP280%20mount/README.md) for [DIY Environment Sensors](https://trmnl.com/blog/environment-sensors/)
+
+---
+
+### Prism case for Pimoroni Inky Frame 7.3
+
+![inky-frame-prism-preview](https://github.com/jkmaxwell/mounts/blob/main/designs/inky_frame_prism/preview/preview.png)
+
+designed by [@jkmaxwell](https://github.com/jkmaxwell), [get the files](https://github.com/jkmaxwell/mounts/tree/main/designs/inky_frame_prism)
