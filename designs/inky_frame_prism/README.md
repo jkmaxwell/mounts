@@ -4,7 +4,7 @@ A two-part desk case for the Pimoroni Inky Frame 7.3 (Spectra). It copies the le
 
 ![Bezel and prism body, unassembled, from four angles](preview/preview.png)
 
-**Status:** printed once in PLA on a Bambu Lab H2D. The fit with the board has not been confirmed yet. The USB opening, button height and battery plug clearance are estimates, so test-fit your board first.
+**Status:** Printed in PLA on a Bambu Lab H2D, and the Inky Frame 7.3 fits. The clearances for the USB opening, buttons, battery plug and screws were designed from estimates.
 
 ### size
 
