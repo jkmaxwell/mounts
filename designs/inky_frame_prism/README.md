@@ -60,4 +60,4 @@ The parts were modeled from scratch using measurements from those files; no geom
 
 ### license
 
-No license has been chosen for this folder yet, so this repository's MIT license does not apply to it.
+This folder is licensed under [CC BY-SA 4.0](LICENSE), not the repository's MIT license. Credit: jkmaxwell on GitHub.
